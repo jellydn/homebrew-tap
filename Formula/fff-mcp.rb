@@ -4,29 +4,29 @@ class FffMcp < Formula
   license "MIT"
 
   # Homebrew reserves `version`; use a local for the release tag.
-  v = "0.11.0"
+  v = "0.12.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.11.0/fff-mcp-aarch64-apple-darwin"
-      sha256 "cc606d9418cfa7764376dcd7b32a33e6459a6cb9a4718be366b024dca6e9fead"
+      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.12.0/fff-mcp-aarch64-apple-darwin"
+      sha256 "92abf7f7b9d3621223c6860ae47e205e350a66ac2737bc21eb17468ebc17dc15"
     end
 
     on_intel do
-      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.11.0/fff-mcp-x86_64-apple-darwin"
-      sha256 "33377a8f96442ebc8b06d3bd2863cf66a520f97a33700e0fb85a09dd7988e862"
+      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.12.0/fff-mcp-x86_64-apple-darwin"
+      sha256 "e36857e172325784152532f2d75ba7816686ecb26d49b80637f0200da3ce7a0c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.11.0/fff-mcp-aarch64-unknown-linux-gnu"
-      sha256 "f413fd1809f18f7ba44524010192d29562d6ba5745e33926be18b99cab6edb89"
+      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.12.0/fff-mcp-aarch64-unknown-linux-gnu"
+      sha256 "ef083338331ac27caca1bac9c6724a718da252d500e0e406a9136ec377b35b77"
     end
 
     on_intel do
-      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.11.0/fff-mcp-x86_64-unknown-linux-gnu"
-      sha256 "1b645947cfa086f8080cd6419899e32cb2c531b122618c1141d9155e449ce647"
+      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.12.0/fff-mcp-x86_64-unknown-linux-gnu"
+      sha256 "306d74fa89234076da7b541bd650886f193d96c336d6fe64c99ccaba15db6f90"
     end
   end
 
