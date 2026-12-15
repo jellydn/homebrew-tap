@@ -8,8 +8,8 @@ class FffMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dmtrKovalenko/fff.nvim/releases/download/v0.12.0/fff-mcp-aarch64-apple-darwin"
-      sha256 "92abf7f7b9d3621223c6860ae47e205e350a66ac2737bc21eb17468ebc17dc15"
+      url "https://github.com/dmtrKovalenko/fff.nvim/archive/refs/tags/v0.12.1.tar.gz"
+      sha256 "b5e4cf3be14677fe29c3034e84bd74e004377ec42f9c67ea805d907b2c4067c2"
     end
 
     on_intel do
